@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wędkarski Ninja — linki</title>
+<meta name="description" content="Wędkarski Ninja — sprzęt, którego używam nad wodą. Spinning, zasiadki, akcesoria.">
+<style>
+  :root{
+    --bg:#0a1218; --card:#121e28; --line:#1e3341;
+    --txt:#eaf2f7; --muted:#8aa3b4; --accent:#2aadff; --accent2:#ffd600;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    min-height:100vh;
+    background-image:radial-gradient(900px 420px at 50% -140px, rgba(42,173,255,.22), transparent 70%);
+  }
+  .wrap{max-width:520px; margin:0 auto; padding:34px 18px 56px}
+  header{text-align:center; margin-bottom:26px}
+  .logo{width:112px;height:112px;display:block;margin:0 auto 14px}
+  h1{
+    font-family:Impact,"Arial Narrow Bold",sans-serif; font-size:34px; letter-spacing:.5px;
+    margin:0 0 6px; text-transform:uppercase;
+  }
+  .sub{color:var(--muted); font-size:15px; margin:0}
+  .link{
+    display:flex; align-items:center; gap:14px;
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:15px 17px; margin:11px 0; text-decoration:none; color:var(--txt);
+    transition:transform .12s ease, border-color .12s ease, background .12s ease;
+  }
+  .link:hover{transform:translateY(-2px); border-color:var(--accent); background:#16252f}
+  .ic{
+    flex:0 0 42px; height:42px; border-radius:11px; display:grid; place-items:center;
+    background:linear-gradient(160deg,rgba(42,173,255,.24),rgba(42,173,255,.06));
+    border:1px solid rgba(42,173,255,.35); font-size:21px;
+  }
+  .txt{flex:1; min-width:0}
+  .t{font-weight:650; font-size:16px; display:block}
+  .d{color:var(--muted); font-size:13px; display:block; margin-top:3px}
+  .arrow{color:var(--muted); font-size:19px}
+  .badge{
+    display:inline-block; font-size:11px; font-weight:700; letter-spacing:.4px;
+    background:var(--accent2); color:#101010; border-radius:6px; padding:2px 7px;
+    margin-left:7px; vertical-align:2px; text-transform:uppercase;
+  }
+  .note{
+    margin-top:26px; padding:14px 16px; border-radius:13px; font-size:12.5px; line-height:1.55;
+    color:var(--muted); background:#0e1a23; border:1px solid var(--line);
+  }
+  .note b{color:var(--txt); font-weight:600}
+  footer{text-align:center; color:var(--muted); font-size:12px; margin-top:26px}
+  @media (prefers-reduced-motion:reduce){.link{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="logo" src="assets/logo.png" alt="Wędkarski Ninja">
+    <h1>Wędkarski Ninja</h1>
+    <p class="sub">Sprzęt, którego naprawdę używam nad wodą 🎣</p>
+  </header>
+
+  <!-- PODMIEŃ  href  na swoje linki afiliacyjne. Poniżej są miejsca na wpisy. -->
+  <a class="link" href="#" data-slot="sklep-1">
+    <span class="ic">🎣</span>
+    <span class="txt">
+      <span class="t">Wędki i kołowrotki <span class="badge">spinning</span></span>
+      <span class="d">To, na czym łowię szczupaki — wybór i link</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="link" href="#" data-slot="sklep-2">
+    <span class="ic">🧰</span>
+    <span class="txt">
+      <span class="t">Skrzynka i przynęty <span class="badge">zasiadka</span></span>
+      <span class="d">Woblery, gumy, koszyki zanętowe</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="link" href="#" data-slot="sklep-3">
+    <span class="ic">🛶</span>
+    <span class="txt">
+      <span class="t">Ponton i akcesoria</span>
+      <span class="d">To, co zabieram na wodę</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="link" href="#" data-slot="sklep-4">
+    <span class="ic">👕</span>
+    <span class="txt">
+      <span class="t">Odzież i gadżety</span>
+      <span class="d">Koszulki, kubki, naklejki z Ninją</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="link" href="#" data-slot="social-tiktok">
+    <span class="ic">📱</span>
+    <span class="txt">
+      <span class="t">TikTok</span>
+      <span class="d">@wedkarski_ninja</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <div class="note">
+    <b>Jak to działa:</b> część linków to linki afiliacyjne. Jeśli kupisz przez nie,
+    dostaję prowizję od sklepu — dla Ciebie cena się nie zmienia. Dzięki temu robię
+    kolejne rolki.
+  </div>
+
+  <footer>© Wędkarski Ninja</footer>
+</div>
+</body>
+</html>
